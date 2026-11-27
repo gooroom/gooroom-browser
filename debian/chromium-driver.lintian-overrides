@@ -1,0 +1,5 @@
+# currently unavoidable embedded libraries
+embedded-library freetype [usr/lib/chromium/chromedriver]
+
+# too many upstream spelling mistakes
+spelling-error-in-binary
